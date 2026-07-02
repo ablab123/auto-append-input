@@ -1,0 +1,14 @@
+{
+    "display_name": "Auto Append Input / 自动追加输入",
+    "name": "auto-append-input",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "dependencies": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "lucky-user",
+    "version": "1.1.0",
+    "homePage": "https://github.com/lucky-user/auto-append-input",
+    "auto_update": false
+}

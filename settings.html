@@ -1,0 +1,76 @@
+<div class="auto-append-input-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b data-i18n="Auto Append Input">自动追加输入</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <label class="checkbox_label">
+                <input type="checkbox" id="aai_enabled" />
+                <span data-i18n="Enable">启用（每次回复后自动在输入框追加文本）</span>
+            </label>
+
+            <hr>
+
+            <div class="aai-slots-label">
+                <span data-i18n="Two texts, pick one">
+                    两段追加文本，点标签切换当前使用哪一段（支持 char / user 等宏变量）
+                </span>
+            </div>
+
+            <div class="aai-tabs">
+                <div class="aai-tab aai-tab-active" data-slot="A" data-i18n="Text A">文本 A</div>
+                <div class="aai-tab" data-slot="B" data-i18n="Text B">文本 B</div>
+            </div>
+            <textarea id="aai_text_a" class="text_pole aai-text" rows="3"
+                      placeholder="文本 A：在这里输入..."></textarea>
+            <textarea id="aai_text_b" class="text_pole aai-text aai-text-hidden" rows="3"
+                      placeholder="文本 B：在这里输入..."></textarea>
+
+            <div class="aai-row">
+                <div class="aai-col">
+                    <label for="aai_position">
+                        <span data-i18n="Position">添加位置</span>
+                    </label>
+                    <select id="aai_position" class="flex1">
+                        <option value="append">末尾追加</option>
+                        <option value="prepend">开头插入</option>
+                    </select>
+                </div>
+                <div class="aai-col">
+                    <label for="aai_separator">
+                        <span data-i18n="Separator">分隔符</span>
+                    </label>
+                    <select id="aai_separator" class="flex1">
+                        <option value="newline">换行</option>
+                        <option value="space">空格</option>
+                        <option value="none">无</option>
+                    </select>
+                </div>
+            </div>
+
+            <label for="aai_trigger">
+                <span data-i18n="Trigger">触发时机</span>
+            </label>
+            <select id="aai_trigger" class="flex1">
+                <option value="ai_reply">仅 AI 回复后</option>
+                <option value="any_message">任何消息后（含自己发的）</option>
+            </select>
+
+            <label class="checkbox_label">
+                <input type="checkbox" id="aai_only_if_empty" />
+                <span data-i18n="Only if empty">仅在输入框为空时才添加（不覆盖我正在打的字）</span>
+            </label>
+
+            <label class="checkbox_label">
+                <input type="checkbox" id="aai_support_macros" />
+                <span data-i18n="Support macros">启用宏替换（把宏变量替换成实际角色名等）</span>
+            </label>
+
+            <div class="aai-test-row">
+                <input type="button" id="aai_test_btn" class="menu_button"
+                       value="立即测试当前文本" />
+            </div>
+        </div>
+    </div>
+</div>
